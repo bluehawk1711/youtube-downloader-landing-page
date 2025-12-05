@@ -69,6 +69,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
+      <meta
+        name="google-site-verification"
+        content="4jBIp_u1ex8ub0zCeOXN-UnbczFciy1aAO90vr7yhH8"
+      />
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
