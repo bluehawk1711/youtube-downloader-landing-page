@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import Script from "next/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -72,6 +73,12 @@ export default function RootLayout({
       <meta
         name="google-site-verification"
         content="4jBIp_u1ex8ub0zCeOXN-UnbczFciy1aAO90vr7yhH8"
+      />
+      <Script
+        async
+        src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4597858955128032"
+        crossOrigin="anonymous"
+        strategy="afterInteractive"
       />
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}

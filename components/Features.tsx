@@ -51,7 +51,9 @@ export const Features = () => {
             <AdBanner size="vertical" className="h-full min-h-[400px]" />
           </div>
           <div className="flex-1 flex justify-center">
-            {/* Maybe a horizontal ad here if needed, or just keep the vertical ones on sides */}
+            {/* <motion.video>
+
+           </motion.video> */}
           </div>
           <div className="hidden lg:block w-[160px]">
             <AdBanner size="vertical" className="h-full min-h-[400px]" />

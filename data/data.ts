@@ -14,7 +14,9 @@ import {
 export const siteConfig = {
   name: "VideoDownloader",
   description: "The Ultimate Video Downloader for Your Desktop",
-  downloadLink: "#", // Static link for now
+  downloadLink:
+    "https://github.com/gourav-1711/4k-video-downloader/releases/download/First/4k-video-downloader.Setup.1.0.0.exe",
+  version: "1.0.1",
 };
 
 export const heroData = {
@@ -22,13 +24,13 @@ export const heroData = {
   subtitle:
     "Download videos from your favorite platforms in HD, 4K, and any format you need. Fast, simple, and watermark-free.",
   ctaText: "Download for Windows",
-  image: "/hero-mockup.png", // Placeholder, we might need to generate or use a generic one
+  image: "/hero-mockup.png",
 };
 
 export const featuresData = [
   {
     title: "Sleek & Intuitive Interface",
-    description: "A modern, easy-to-navigate design that gets the job done.",
+    description: "A Modern, easy to navigate design that gets the job done.",
     icon: Layers,
   },
   {
@@ -37,18 +39,18 @@ export const featuresData = [
     icon: Settings,
   },
   {
-    title: "Download Entire Playlists",
+    title: "Download Entire Playlists In One Click",
     description: "Save time by downloading multiple videos at once.",
     icon: ListVideo,
   },
   {
-    title: "Blazing-Fast Downloads",
+    title: "Super Fast Downloads",
     description: "Optimized for speed, so you spend less time waiting.",
     icon: Zap,
   },
   {
-    title: "Multiple Formats",
-    description: "Convert videos to MP4, MP3, AVI, and more.",
+    title: "Multiple Formats Availible",
+    description: "Convert videos to MP4, MP3 and more.",
     icon: FileVideo,
   },
   {
@@ -58,7 +60,7 @@ export const featuresData = [
   },
   {
     title: "No Watermarks",
-    description: "Get clean, original quality videos every time.",
+    description: "Get clean, original high quality videos every time.",
     icon: Shield,
   },
   {
@@ -67,14 +69,12 @@ export const featuresData = [
     icon: Monitor,
   },
   {
-    title: "HD & 4K Support",
-    description: "Download in the highest quality available, up to 8K.",
+    title: "FHD & 4K Support",
+    description: "Download in the highest quality available, up to 4K.",
     icon: Video,
   },
 ];
 
-// Helper for icon since we can't directly use the component in the array if we want to map cleanly in some contexts,
-// but for this simple app, passing the component is fine.
 import { ListVideo } from "lucide-react";
 
 export const supportedPlatforms = [
@@ -84,18 +84,21 @@ export const supportedPlatforms = [
   { name: "Twitter", icon: "twitter" },
 ];
 
+export const supportedSites =
+  "https://ytdl-org.github.io/youtube-dl/supportedsites.html";
+
 export const stepsData = [
   {
     step: 1,
     title: "Copy & Paste URL",
     description:
-      "Find the video you want to download and copy its link from the browser.",
+      "Find the video or playlist you want to download and copy its link from the browser.",
   },
   {
     step: 2,
     title: "Choose Format",
     description:
-      "Paste the link into our app and select your desired video quality and format (MP4, MP3, etc.).",
+      "Paste the link into our app and select your desired video or playlist quality and format (MP4, MP3, etc.).",
   },
   {
     step: 3,
@@ -109,25 +112,20 @@ export const faqData = [
   {
     question: "Is this app free to use?",
     answer:
-      "Yes, the basic version of our Video Downloader is completely free. We also offer a premium version with advanced features like batch downloads and higher quality options.",
+      "Yes, This App Is Completely free and ad free to use and has no limit ",
   },
   {
     question: "Is it safe to download and install this application?",
     answer:
-      "Absolutely. Our application is verified and free from malware or adware. We prioritize user security and privacy.",
+      "Absolutely Yes. This App doesnt Collect any data or send malware or virus.",
   },
   {
     question: "What operating systems are supported?",
-    answer:
-      "Currently, we support Windows 10 and 11. A macOS version is in development and will be released soon.",
+    answer: "Currently, we support Windows 10 and 11.",
   },
 ];
 
 export const footerData = {
-  copyright: "© 2024 VideoDownloader. All rights reserved.",
-  links: [
-    { label: "Privacy Policy", href: "#" },
-    { label: "Terms of Service", href: "#" },
-    { label: "Contact", href: "#" },
-  ],
+  copyright: "©2025 4k Video Downloader. All rights reserved.",
+  links: [],
 };

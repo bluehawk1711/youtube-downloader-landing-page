@@ -2,7 +2,7 @@
 import React from "react";
 import { motion } from "motion/react";
 import { Button } from "./ui/button";
-import { heroData } from "@/data/data";
+import { heroData, siteConfig } from "@/data/data";
 import Image from "next/image";
 import { CardContainer, CardBody, CardItem } from "./ui/3d-card";
 
@@ -41,10 +41,16 @@ export const Hero = () => {
           transition={{ duration: 0.5, delay: 0.4 }}
         >
           <Button
+            onClick={() => window.open(siteConfig.downloadLink)}
             size="lg"
-            className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-8 py-6 text-lg shadow-[0_0_20px_rgba(37,99,235,0.3)] dark:shadow-[0_0_20px_rgba(37,99,235,0.5)]"
+            className="bg-blue-600 hover:bg-blue-700 text-white rounded-full px-8 py-7 text-lg shadow-[0_0_20px_rgba(37,99,235,0.3)] dark:shadow-[0_0_20px_rgba(37,99,235,0.5)] flex flex-col   "
           >
-            {heroData.ctaText}
+            <span>
+              {heroData.ctaText}
+            </span>
+            <span className="text-muted text-sm block">
+             Version : {siteConfig.version}
+            </span>
           </Button>
         </motion.div>
 

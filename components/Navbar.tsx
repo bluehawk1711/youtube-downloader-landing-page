@@ -50,7 +50,7 @@ export const Navbar = () => {
           </div>
           <span
             className={cn(
-              "font-bold text-xl transition-colors",
+              "hidden sm:block font-bold text-xl transition-colors",
               isScrolled
                 ? "text-zinc-900 dark:text-white"
                 : "text-zinc-900 dark:text-white"
