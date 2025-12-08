@@ -89,9 +89,7 @@ export const Steps = () => {
           ))}
         </div>
 
-        <div className="mt-20 flex justify-center">
-          <AdBanner size="banner" className="max-w-3xl" />
-        </div>
+        
       </div>
     </section>
   );
