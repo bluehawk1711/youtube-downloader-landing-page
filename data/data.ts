@@ -10,72 +10,88 @@ import {
   Settings,
   HelpCircle,
 } from "lucide-react";
+import { ListVideo } from "lucide-react";
 
 export const siteConfig = {
-  name: "VideoDownloader",
-  description: "The Ultimate Video Downloader for Your Desktop",
+  name: "4K Video Downloader",
+  description:
+    "Powerful 4K video downloader for YouTube, Instagram, TikTok, Twitter and 1000+ sites. Download videos, playlists, and audio in high quality.",
   downloadLink:
     "https://github.com/gourav-1711/4k-video-downloader/releases/download/First/4k-video-downloader.Setup.1.0.0.exe",
   version: "1.0.1",
 };
 
 export const heroData = {
-  title: "The Ultimate Video Downloader for Your Desktop",
+  title: "4K Video Downloader Free",
   subtitle:
-    "Download videos from your favorite platforms in HD, 4K, and any format you need. Fast, simple, and watermark-free.",
+    "Download videos, audio, playlists, and channels from 1000+ supported websites in FHD, 4K, and multiple formats. Fast, reliable, and watermark-free.",
   ctaText: "Download for Windows",
-  image: "/hero-mockup.png",
+  image: "/image1.webp",
+  images: [
+    "/image1.webp",
+    "/image2.webp",
+    "/image3.webp",
+    "/image4.webp",
+    "/image5.webp",
+  ],
 };
 
 export const featuresData = [
   {
-    title: "Sleek & Intuitive Interface",
-    description: "A Modern, easy to navigate design that gets the job done.",
+    title: "Modern & Easy Interface",
+    description:
+      "Clean, intuitive design that makes downloading videos fast and simple.",
     icon: Layers,
   },
   {
-    title: "Choose Your Format & Quality",
-    description: "Select from MP4, MP3, and more in resolutions up to 4K.",
+    title: "Multiple Formats & Quality Options",
+    description:
+      "Download videos as MP4, MP3, and other formats with resolutions up to 4K.",
     icon: Settings,
   },
   {
-    title: "Download Entire Playlists In One Click",
-    description: "Save time by downloading multiple videos at once.",
+    title: "One-Click Playlist Downloads",
+    description:
+      "Download complete playlists or channels instantly without manual work.",
     icon: ListVideo,
   },
   {
-    title: "Super Fast Downloads",
-    description: "Optimized for speed, so you spend less time waiting.",
+    title: "Ultra-Fast Download Speed",
+    description:
+      "Optimized engine for quick video downloads without buffering delays.",
     icon: Zap,
   },
   {
-    title: "Multiple Formats Availible",
-    description: "Convert videos to MP4, MP3 and more.",
+    title: "Video & Audio Conversion",
+    description:
+      "Convert videos easily to MP4, MP3, and other supported media formats.",
     icon: FileVideo,
   },
   {
     title: "Playlist & Channel Support",
-    description: "Grab entire playlists or channels with a single click.",
+    description:
+      "Save full YouTube playlists or entire channels with a single click.",
     icon: ListVideo,
   },
   {
-    title: "No Watermarks",
-    description: "Get clean, original high quality videos every time.",
+    title: "No Watermarks Ever",
+    description:
+      "Download clean, original quality videos with zero branding or watermarks.",
     icon: Shield,
   },
   {
-    title: "Ready for Offline",
-    description: "Save videos to your device for viewing anywhere, anytime.",
+    title: "Offline Viewing Ready",
+    description:
+      "Store downloaded videos locally and watch them anytime without internet.",
     icon: Monitor,
   },
   {
-    title: "FHD & 4K Support",
-    description: "Download in the highest quality available, up to 4K.",
+    title: "Full HD & 4K Resolution",
+    description:
+      "Enjoy high-quality downloads including 1080p, 2K, and 4K formats.",
     icon: Video,
   },
 ];
-
-import { ListVideo } from "lucide-react";
 
 export const supportedPlatforms = [
   { name: "YouTube", icon: "youtube" },
@@ -90,21 +106,21 @@ export const supportedSites =
 export const stepsData = [
   {
     step: 1,
-    title: "Copy & Paste URL",
+    title: "Copy the Video Link",
     description:
-      "Find the video or playlist you want to download and copy its link from the browser.",
+      "Copy the URL of the video, audio, playlist, or channel you want to download.",
   },
   {
     step: 2,
-    title: "Choose Format",
+    title: "Paste Link & Choose Format",
     description:
-      "Paste the link into our app and select your desired video or playlist quality and format (MP4, MP3, etc.).",
+      "Paste the link into the downloader and select your preferred quality and file format.",
   },
   {
     step: 3,
-    title: "Click Download",
+    title: "Download Instantly",
     description:
-      "Hit the download button and the video will be saved to your computer in seconds.",
+      "Click download and your video or audio file will be saved to your computer.",
   },
 ];
 
@@ -112,23 +128,26 @@ export const faqData = [
   {
     question: "Is this app free to use?",
     answer:
-      "Yes, This App Is Completely free and ad free to use and has no limit ",
+      "Yes. The 4K Video Downloader app is completely free, ad-free, and has no usage limits.",
   },
   {
-    question: "Is it safe to download and install this application?",
+    question: "Is the application safe?",
     answer:
-      "Absolutely Yes. This App doesnt Collect any data or send malware or virus.",
+      "Absolutely. The app does not collect personal data and contains no malware, tracking, or unwanted software.",
   },
   {
-    question: "What operating systems are supported?",
-    answer: "Currently, we support Windows 10 and 11.",
+    question: "Which operating systems are supported?",
+    answer: "Currently available for Windows 10 and Windows 11.",
   },
 ];
 
 export const footerData = {
-  copyright: "©2025 4k Video Downloader. All rights reserved.",
-  links: [{
-    label : "Home",
-    href : "/"
-  }],
+  copyright:
+    "©2025 4K Video Downloader. Download videos from 1000+ supported websites.",
+  links: [
+    {
+      label: "Home",
+      href: "/",
+    },
+  ],
 };

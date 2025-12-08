@@ -12,23 +12,49 @@ export default function Home() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "VideoDownloader",
+    name: "4K Video Downloader for Windows",
+    alternateName:
+      "YouTube Video Downloader, TikTok Downloader, Instagram Video Saver",
     operatingSystem: "Windows 10, Windows 11",
     applicationCategory: "MultimediaApplication",
+    applicationSubCategory: "VideoDownloader",
+    softwareVersion: "1.0.1",
+
+    description:
+      "Fast and free 4K video downloader for Windows. Download videos, playlists, audio, reels and shorts from YouTube, Instagram, TikTok, Twitter and 1000+ sites in MP4, MP3, and more.",
+
+    keywords:
+      "4K video downloader, YouTube downloader for PC, TikTok video download Windows, Instagram reels downloader, free video downloader app, MP4 download, MP3 converter, playlist downloader, desktop video downloader",
+
+    featureList: [
+      "Download videos in 1080p, 2K, 4K",
+      "YouTube playlist and channel download",
+      "Instagram reels and TikTok video download",
+      "MP4 and MP3 conversion",
+      "Batch video download",
+      "No watermark downloads",
+      "Fast download engine",
+      "Supports 1000+ websites",
+      "Free to use, no ads",
+    ],
+
     aggregateRating: {
       "@type": "AggregateRating",
       ratingValue: "4.8",
       ratingCount: "1250",
     },
+
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "INR",
+      availability: "https://schema.org/InStock",
     },
-    description:
-      "The ultimate video downloader for your desktop. Download videos from YouTube, Instagram, TikTok, and more in 4K.",
-    featureList:
-      "4K Download, Batch Download, MP3 Conversion, Playlist Support",
+
+    downloadUrl:
+      "https://github.com/gourav-1711/4k-video-downloader/releases/download/First/4k-video-downloader.Setup.1.0.0.exe",
+
+    operatingSystemsSupported: ["Windows 10", "Windows 11"],
   };
 
   return (
@@ -37,22 +63,20 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      
+
       <Navbar />
       <Hero />
 
-      {/* Ad between Hero and Features */}
-      <div className="bg-zinc-50 dark:bg-zinc-950 py-8 flex justify-center">
-        <AdBanner size="banner" className="max-w-4xl mx-4" />
-      </div>
 
       <ParallaxSection speed={0.05}>
         <Features />
       </ParallaxSection>
+      <AdBanner />
 
       <ParallaxSection speed={0.1}>
         <Steps />
       </ParallaxSection>
+      <AdBanner />
 
       <ParallaxSection speed={0.05}>
         <FAQ />

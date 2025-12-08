@@ -16,46 +16,57 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: {
     default:
-      "VideoDownloader - Free 4K Video Downloader for YouTube, Instagram & More",
-    template: "%s | VideoDownloader",
+      "4K Video Downloader for Windows – Free YouTube, Instagram & TikTok Downloader",
+    template: "%s | 4K Video Downloader",
   },
+
   description:
-    "Download videos from YouTube, Instagram, TikTok, and more in 4K, HD, and MP3 formats. Free, fast, and secure video downloader for Windows.",
+    "Free 4K video downloader for Windows. Download videos, audio, reels and playlists from YouTube, Instagram, TikTok, Twitter and 1000+ sites in MP4 and MP3 formats. Fast, secure and watermark-free.",
+
   keywords: [
-    "video downloader 4k free",
-    "free youtube video downloader",
-    "instagram reel downloader",
-    "youtube video downloader free",
-    "tiktok downloader",
-    "4k video downloader",
-    "mp3 converter",
-    "video saver",
+    "4K video downloader",
+    "free video downloader for Windows",
+    "YouTube video downloader PC",
+    "Instagram reels downloader",
+    "TikTok video downloader",
+    "MP4 downloader",
+    "MP3 converter",
+    "playlist downloader",
+    "download YouTube videos free",
+    "desktop video downloader",
+    "HD video downloader",
   ],
-  authors: [{ name: "VideoDownloader Team" }],
-  creator: "VideoDownloader Team",
+
+  authors: [{ name: "4K Video Downloader Team" }],
+  creator: "4K Video Downloader Team",
+
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: process.env.NEXT_PUBLIC_APP_DOMAIN, // Replace with actual URL
-    title: "VideoDownloader - The Ultimate Free Video Downloader",
+    url: process.env.NEXT_PUBLIC_APP_DOMAIN,
+    title:
+      "4K Video Downloader – Download Videos from YouTube, Instagram & TikTok Free",
     description:
-      "Download 4K videos from YouTube, Instagram, and TikTok for free. No watermarks, high speed.",
-    siteName: "VideoDownloader",
+      "Download 4K, HD and MP3 from YouTube, Instagram, TikTok, Twitter and 1000+ platforms. Fast, free, no ads, no watermarks.",
+    siteName: "4K Video Downloader",
     images: [
       {
-        url: "/og-image.png", // We should ideally create this too, but for now...
+        url: "/logp.webp",
         width: 1200,
         height: 630,
-        alt: "VideoDownloader App",
+        alt: "4K Video Downloader App",
       },
     ],
   },
+
   twitter: {
     card: "summary_large_image",
-    title: "VideoDownloader - Free 4K Video Downloader",
-    description: "Download videos from your favorite platforms in seconds.",
+    title: "4K Video Downloader – Fast & Free YouTube Downloader",
+    description:
+      "Download YouTube videos, reels, shorts, TikTok videos and more in MP4, MP3 and 4K quality.",
     images: ["/og-image.png"],
   },
+
   icons: {
     icon: "/icon.png",
   },

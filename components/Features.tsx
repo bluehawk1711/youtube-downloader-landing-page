@@ -45,20 +45,7 @@ export const Features = () => {
           ))}
         </div>
 
-        {/* Ad Space */}
-        <div className="mt-20 flex justify-between items-center gap-8">
-          <div className="hidden lg:block w-[160px]">
-            <AdBanner size="vertical" className="h-full min-h-[400px]" />
-          </div>
-          <div className="flex-1 flex justify-center">
-            {/* <motion.video>
-
-           </motion.video> */}
-          </div>
-          <div className="hidden lg:block w-[160px]">
-            <AdBanner size="vertical" className="h-full min-h-[400px]" />
-          </div>
-        </div>
+       
       </div>
     </section>
   );
