@@ -12,7 +12,7 @@ export const Footer = () => {
           </div>
 
           <div className="flex gap-6">
-            {footerData.links.map((link, index) => (
+            { footerData.links.map((link, index) => (
               <Link
                 key={index}
                 href={link.href}

@@ -127,5 +127,8 @@ export const faqData = [
 
 export const footerData = {
   copyright: "©2025 4k Video Downloader. All rights reserved.",
-  links: [],
+  links: [{
+    label : "Home",
+    href : "/"
+  }],
 };
